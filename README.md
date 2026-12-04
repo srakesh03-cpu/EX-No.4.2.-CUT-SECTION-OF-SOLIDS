@@ -124,7 +124,7 @@ If the rim is too thin:
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
-<img width="1142" height="577" alt="Screenshot 2026-12-02 211332" src="https://github.com/user-attachments/assets/cc511bb8-c405-4c40-99a3-2f95e94f9449" />
+<img width="1050" height="711" alt="Screenshot 2026-12-04 154130" src="https://github.com/user-attachments/assets/222926cb-8db3-41c6-8061-86924dfcc24c" />
 
 
 ## RESULT:
